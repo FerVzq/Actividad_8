@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Ejercicio 02</title>
+    <script>
+        function cambiarColor() {
+            const parrafos = document.getElementsByClassName('nota');
+            for (var i = 0; i < parrafos.length; i++) {
+                parrafos[i].style.color = "purple";
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav ms-auto mb-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Principal</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1>Ejercicio 02</h1>
+        <hr>
+        <p class="nota">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur consectetur recusandae at
+            dolor animi quam blanditiis, aspernatur eligendi molestias accusantium eum doloribus obcaecati voluptatum
+            quia mollitia sunt, error, adipisci aut!</p>
+        <br>
+        <p class="nota">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, corporis possimus iste
+            aspernatur laudantium molestias soluta quos eveniet aliquam, deserunt repudiandae magnam aut voluptas?
+            Similique perspiciatis tenetur vitae molestias quas!</p>
+        <br>
+        <p class="nota">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eum suscipit rerum dolorem, possimus
+            sint, repellat laborum debitis voluptatum sit numquam impedit error, est aperiam non rem molestiae sunt ut
+            deserunt!</p>
+        <input type="button" value="Cambiar Color" onclick="cambiarColor();">
+    </main>
+</body>
+</html>
